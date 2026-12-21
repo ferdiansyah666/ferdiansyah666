@@ -1,5 +1,5 @@
 ### Moch Ferdiansyah
 
-Junior Fullstack developer.
+Junior Fullstack Developer
 
 ![Metrics](./github-metrics.svg)
